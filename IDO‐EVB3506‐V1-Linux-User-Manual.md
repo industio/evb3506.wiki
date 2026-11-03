@@ -8,14 +8,14 @@ The mainboard provides four serial ports (excluding the debug serial port), as s
 
 ### 1.1 RS232
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image02.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image02.png)
 
 | No. | Connector Position | Level Type | Serial Device Node | Remarks |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | J10 | RS232 | `/dev/ttyS1` |  |
 | 2 | J11 | RS232 | `/dev/ttyS2` | This function is disabled by default (pin conflict with RGB screen) |
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image03.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image03.png)
 
 Pin Definition:
 
@@ -34,14 +34,14 @@ root@rk3506-buildroot:/# microcom -s 115200 -p /dev/ttyS1
 
 ### 1.2 RS485
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image04.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image04.png)
 
 | No. | Connector Position | Level Type | Serial Device Node | Remarks |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | J12 | RS485 | `/dev/ttyS3` | / |
 | 2 | J13 | RS485 | `/dev/ttyS4` | This function is disabled by default (pin conflict with RGB screen) |
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image05.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image05.png)
 
 Pin Definition:
 
@@ -67,7 +67,7 @@ root@rk3506-buildroot:/# microcom -s 115200 /dev/ttyS3
 
 The mainboard provides two USB connectors, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image06.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image06.png)
 
 | No. | Connector Position | Type |
 | :---: | :---: | :---: |
@@ -89,7 +89,7 @@ root@rk3506-buildroot:/# mount
 
 The mainboard provides one Micro SD interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image07.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image07.png)
 
 After inserting an SD card, it is mounted to `/mnt/sdcard` by default, as shown below:
 
@@ -110,7 +110,7 @@ root@rk3506-buildroot:/# mount
 
 The mainboard provides two 100M Ethernet interfaces, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image08.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image08.png)
 
 | No. | Connector Position | Rate | Network Node |
 | :---: | :---: | :---: | :---: |
@@ -171,7 +171,7 @@ Takes effect after power-off restart; this static IP setting remains effective.
 
 The mainboard provides one RTC interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image09.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image09.png)
 
 RTC time setting method:
 
@@ -197,14 +197,14 @@ root@rk3506-buildroot:/# hwclock --systohc
 
 The mainboard provides two CAN interfaces, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image10.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image10.png)
 
 | No. | Connector Position | Level Type | Device Node | Remarks |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | J15 | CAN | `can1` |  |
 | 2 | J16 | CAN | `can0` | This function is disabled by default (pin conflict with RGB screen) |
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image11.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image11.png)
 
 Pin Definition:
 
@@ -264,9 +264,9 @@ $ ip link show can0
 
 The mainboard provides one China Mobile 4G module ML307R, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image12.png)
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image13.png)
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image14.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image12.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image13.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image14.png)
 
 This module only supports the following frequency bands:
 
@@ -329,7 +329,7 @@ ping 8.8.8.8 -I eth2
 
 The mainboard provides one NearLink module, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image15.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image15.png)
 ### 8.1 SLE
 
 Use two boards for peer-to-peer testing.
@@ -340,7 +340,7 @@ The other board runs: `/usr/bin/sle_server_sample`.
 
 The test results are as follows:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image16.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image16.png)
 
 ### 8.2 BLE
 
@@ -417,7 +417,7 @@ PING www.baidu.com (103.235.46.102): 56 data bytes
 
 The mainboard provides sound card interfaces, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image17.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image17.png)
 
 | No. | Connector Position | Function |
 | :---: | :---: | :---: |
@@ -482,7 +482,7 @@ Recording WAVE '/tmp/test_mic1.wav' : Signed 16 bit Little Endian, Rate 44100 Hz
 
 The mainboard provides one expansion interface, used as GPIO by default, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image18.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image18.png)
 
 | No. | Connector Position | GPIO Label | GPIO Number |
 | :---: | :---: | :---: | :---: |
@@ -521,15 +521,15 @@ gpioget gpiochip2 3
 
 The mainboard provides one MIPI interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image19.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image19.png)
 
 ### 11.2 RGB Screen
 
 The mainboard provides one RGB interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image20.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image20.png)
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image21.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image21.png)
 
 Pin Definition:
 
@@ -591,14 +591,14 @@ The mainboard provides four serial ports (excluding the debug serial port), as s
 
 ### 1.1 RS232
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image22.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image22.png)
 
 | No. | Connector Position | Level Type | Serial Device Node | Remarks |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | J10 | RS232 | `/dev/ttyS1` |  |
 | 2 | J11 | RS232 | `/dev/ttyS2` | This function is disabled by default (pin conflict with RGB screen) |
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image23.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image23.png)
 
 Pin Definition:
 
@@ -617,14 +617,14 @@ root@rk3506-buildroot:/# microcom -s 115200 -p /dev/ttyS1
 
 ### 1.2 RS485
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image24.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image24.png)
 
 | No. | Connector Position | Level Type | Serial Device Node | Remarks |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | J12 | RS485 | `/dev/ttyS3` |  |
 | 2 | J13 | RS485 | `/dev/ttyS4` | This function is disabled by default (pin conflict with RGB screen) |
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image25.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image25.png)
 
 Pin Definition:
 
@@ -650,7 +650,7 @@ root@rk3506-buildroot:/# microcom -s 115200 -p /dev/ttyS3
 
 The mainboard provides two USB connectors, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image26.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image26.png)
 
 | No. | Connector Position | Type |
 | :---: | :---: | :---: |
@@ -672,7 +672,7 @@ root@ido:~# mount
 
 The mainboard provides one Micro SD interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image27.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image27.png)
 
 After inserting an SD card, it is mounted to `/mnt/sdcard` by default, as shown below:
 
@@ -693,7 +693,7 @@ root@ido:~# mount
 
 The mainboard provides two 100M Ethernet interfaces, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image28.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image28.png)
 
 | No. | Connector Position | Rate | Network Node |
 | :---: | :---: | :---: | :---: |
@@ -754,7 +754,7 @@ Takes effect after power-off restart; this static IP setting remains effective.
 
 The mainboard provides one RTC interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image29.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image29.png)
 
 RTC time setting method:
 
@@ -780,14 +780,14 @@ root@ido:~# hwclock --systohc
 
 The mainboard provides two CAN interfaces, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image30.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image30.png)
 
 | No. | Connector Position | Level Type | Device Node | Remarks |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | J15 | CAN | `can1` |  |
 | 2 | J16 | CAN | `can0` | This function is disabled by default (pin conflict with RGB screen) |
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image31.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image31.png)
 
 Pin Definition:
 
@@ -847,9 +847,9 @@ $ ip link show can0
 
 The mainboard provides one China Mobile 4G module ML307R, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image32.png)
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image33.png)
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image14.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image32.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image33.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image14.png)
 
 This module only supports the following frequency bands:
 
@@ -905,7 +905,7 @@ eth2      Link encap:Ethernet  HWaddr AC:0C:29:A3:9B:6D
 
 The mainboard provides one NearLink module, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image35.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image35.png)
 
 ### 8.1 SLE
 
@@ -917,7 +917,7 @@ The other board runs: `/usr/bin/sle_server_sample`.
 
 The test results are as follows:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image36.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image36.png)
 
 ### 8.2 BLE
 
@@ -991,7 +991,7 @@ PING www.baidu.com (103.235.46.102): 56 data bytes
 
 The mainboard provides sound card interfaces, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image37.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image37.png)
 
 | No. | Connector Position | Function |
 | :---: | :---: | :---: |
@@ -1061,7 +1061,7 @@ Recording WAVE '/tmp/test_mic1.wav' : Signed 16 bit Little Endian, Rate 44100 Hz
 
 The mainboard provides one expansion interface, used as GPIO by default, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image38.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image38.png)
 
 | No. | Connector Position | GPIO Label | GPIO Number |
 | :---: | :---: | :---: | :---: |
@@ -1100,15 +1100,15 @@ gpioget gpiochip2 3
 
 The mainboard provides one MIPI interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image39.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image39.png)
 
 ### 11.2 RGB Screen
 
 The mainboard provides one RGB interface, as shown below:
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image40.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image40.png)
 
-![Image](https://github.com/industio/evb3506/blob/master/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image41.png)
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20Linux%20User%20Manual/image41.png)
 
 Pin Definition:
 

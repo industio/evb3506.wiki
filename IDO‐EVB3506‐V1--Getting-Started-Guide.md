@@ -225,4 +225,57 @@ There are three ways to enter flash mode; choose any one of them.
 
 ![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image24.jpeg)
 
-3. In the terminal, run `adb devices` to confirm that the device is connected, then run `adb…
+3. In the terminal, run `adb devices` to confirm that the device is connected, then run `adb reboot loader` to enter flash mode, as shown below.
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image27.png)
+
+### 7.2.3 Maskrom Mode
+
+This is the method of last resort, used mainly when the system cannot boot and Loader mode cannot be entered.
+
+1. Disconnect the board from the power supply.
+2. Connect one end of a USB Type-A to Type-C data cable to the host and the other end to the development board, as shown below.
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image17.jpeg)
+
+3. Short the test points on the board and keep them shorted, as shown below.
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image28.jpeg)
+
+4. Connect the power supply to power up the board. Once the board is recognized, release the shorted test points; the tool will correctly report **"Found One MASKROM Device"**, as shown below.
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image29.png)
+
+## 7.3 Flashing Procedure
+
+### 7.3.1 Selecting the Firmware
+
+Click **Upgrade Firmware → Firmware** and select the firmware to be flashed, as shown below.
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image30.png)
+
+Select the firmware — a buildroot full-image firmware is used here as an example, as shown below.
+
+**The corresponding netdisk firmware path is** `SDK Dropbox EVB3506/Linux/4.Softwareinformation/Firmware(Wholepackage)/Buildroot2024`
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image31.jpeg)
+
+### 7.3.2 Firmware Download
+
+When the firmware is loaded the chip information is displayed; after confirming that the EVB and chip information match, click [Upgrade], as shown below:
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image32.png)
+
+When the download completes, a success message appears on the right. After the board finishes flashing, wait for the system to boot up and the tool will show at the bottom **"Found One ADB Device"**, indicating that flashing succeeded, as shown below:
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image33.png)
+
+### 7.3.3 Erase (Optional)
+
+If flashing does not work with the methods above, try erasing the storage and flashing again.
+
+Click [Advanced Function] and then [Erase All], as shown below:
+
+![Image](https://github.com/industio/evb3506/blob/main/img/IDO-EVB3506-V1%20EVB%20Getting%20Started%20Guide/image34.png)
+
+**Note**：Erase-and-flash clears data burned by the Rockchip programming tool, such as the SN and MAC address. Do not erase unless necessary!

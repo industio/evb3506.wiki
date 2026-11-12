@@ -14,7 +14,7 @@
 
 ### First Time Using?
 - [[IDO‐EVB3506‐V1  Getting Started Guide]] — Unboxing, serial connection, first power-on
-- [[IDO‐EVB3506‐V1 Making a Linux Boot SD Card]] — Create a Linux boot SD card
+- [[IDO‐EVB3506‐V1 Making a Linux Boot SD Card]] — Create a Linux boot SD card (Optional)
 
 ### System Usage and Development
 - [[IDO‐EVB3506‐V1 Linux User Manual]] — System configuration and daily usage

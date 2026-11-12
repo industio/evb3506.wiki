@@ -31,8 +31,8 @@
 - [[IDO‐EVB3506‐V1 How to Flash the MAC Address]] — MAC address flashing
 
 ## 📋 Product Information
-- [[IDO‐EVB3506‐V1 Introduction]] *(To be added)*
-- [[IDO‐EVB3506‐V1 Hardware Specifications]] *(To be added)*
+- [[IDO‐EVB3506‐V1 Introduction]] 
+- [[IDO‐EVB3506‐V1 Hardware Specifications]] 
 
 ## 🔗 Full Navigation
 

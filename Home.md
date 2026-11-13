@@ -18,13 +18,13 @@
 
 ### System Usage and Development
 - [[IDO‐EVB3506‐V1 Linux User Manual]] — System configuration and daily usage
+- [[rk Docker Compilation Environment Import Guide]] — Docker Compilation Environment Import Guide
 - [[IDO‐EVB3506‐V1 Linux Development Manual]] — Drivers, compilation, and low-level development
 - [[IDO‐EVB3506‐V1 File System Packaging Method]] — File system packaging
 - [[IDO‐EVB3506‐V1 LVGL Application Development Manual]] — LVGL UI application development
 
 ### Docker and Containers
 - [[IDO‐EVB3506‐V1 Docker Installation and Usage Manual]] — Docker installation and usage
-- [[RK Docker Image Import Guide]] — RK Docker image import
 
 ### Configuration and Debugging
 - [[IDO‐EVB3506‐V1 Boot Logo Enable and Replacement Guide]] — Boot logo enable and replacement

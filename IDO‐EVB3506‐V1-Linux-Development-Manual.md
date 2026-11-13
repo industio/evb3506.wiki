@@ -1567,9 +1567,26 @@ Generally, if you encounter a problem where the screen cannot display, you need 
 
 IDO-EVB3506-V1 uses the HYM8563 as the RTC (Real Time Clock). An RTC battery must be connected to power the RTC chip to ensure that the RTC can operate normally after a short period of system power loss.
 
-DTS configuration reference: `kernel/arch/arm/boot/dts/rk3502-ido_evb3506_v1a.dtsi`
+DTS configuration reference: `kernel/arch/arm/boot/dts/ido-evb3506-v1a-emmc.dtsi`
 
 Driver reference: `kernel/drivers/rtc/rtc-hym8563.c`
+
+
+```bash
+	hym8563: hym8563@51 {
+		status = "okay";
+		compatible = "haoyu,hym8563";
+		reg = <0x51>;
+		#clock-cells = <0>;
+		clock-frequency = <32768>;
+		clock-output-names = "hym8563";
+		pinctrl-names = "default";
+		//pinctrl-0 = <&hym8563_int>;
+		//interrupt-parent = <&gpio0>;
+		//interrupts = <RK_PA0 IRQ_TYPE_LEVEL_LOW>;
+		//wakeup-source;
+	};
+```
 
 The RTC usage method under Linux is:
 

@@ -54,6 +54,15 @@ repo init -u https://github.com/industio/evb3506.git -b main -m manifests/evb350
 repo sync
 ```
 
+Ubuntu Base system:
+
+```shell
+mkdir ~/evb3506_sdk
+cd ~/evb3506_sdk
+repo init -u https://github.com/industio/evb3506.git -b main -m manifests/evb3506_ubuntu.xml
+repo sync
+```
+
 ### Method 2: SDK Offline Installation Download
 
 Download path (Dropbox): `EVB3506/Linux/4. Software information/Linux/SDK`
